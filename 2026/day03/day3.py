@@ -4,14 +4,6 @@ def load_input(file_path:str) -> list[str]:
     with open(file_path, 'r') as f:
         forest = []
         for i, line in enumerate(f.readlines()):
-            for j, square in enumerate(line):
-                forest.append([square for square in line.strip()])
-        return forest
-
-def load_input(file_path:str) -> list[str]:
-    with open(file_path, 'r') as f:
-        forest = []
-        for i, line in enumerate(f.readlines()):
             for j, square in enumerate(line.strip()):
                 if square == '#':
                     forest.append(tuple([i,j]))
